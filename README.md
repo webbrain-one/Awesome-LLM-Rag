@@ -94,6 +94,7 @@ This repository is actively maintained and welcomes contributions from the commu
 - [Best Practices for LLM Evaluation of RAG Applications](https://www.databricks.com/blog/LLM-auto-eval-best-practices-RAG) - Databricks' guide on RAG evaluation
 - [OpenAI Cookbook RAG Examples](https://github.com/openai/openai-cookbook/blob/main/examples/How_to_combine_GPT4o_with_RAG_Outfit_Assistant.ipynb) - How to Combine GPT-4o Mini with RAG - Create a Clothing Matchmaker App
 - [Optimizing RAG Applications](https://medium.com/madhukarkumar/secrets-to-optimizing-rag-llm-apps-for-better-accuracy-performance-and-lower-cost-da1014127c0a) - Secrets to Optimizing RAG LLM Apps for Better Performance, Accuracy and Lower Costs!
+- [Factuality and Faithfulness Metrics for RAG: A Practical Guide](https://s4stack.com/factuality-and-faithfulness-metrics-for-rag/) - Explains factuality and faithfulness metrics for evaluating RAG answers.
 
 
 ## 🗄️ Vector Database
